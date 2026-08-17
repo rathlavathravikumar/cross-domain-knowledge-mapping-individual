@@ -1,0 +1,6 @@
+{
+  "name": "Cross-Domain Knowledge Mapping Tool",
+  "description": "Student academic project featuring custom NLP pipelines, Named Entity Recognition, triplet relation extraction, semantic vector search, and interactive knowledge graph visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
